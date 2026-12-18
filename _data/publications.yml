@@ -1,7 +1,13 @@
 main:
+  - title: "Can Frontier Auto Researchers Reconstruct Human Research Decisions in AI?"
+    authors: <strong>Shengyun Si</strong>, Junjie Chu, Ye Leng, Yang Zhang
+    conference_short: ICLR 2027
+    conference: <strong>ICLR</strong>, 2027
+    pdf: https://arxiv.org/abs/2611.12429
+
 
   - title: "THINK BEFORE REFUSE: Triggering Safety Reflection in LLMs to Mitigate False Refusal Behaviour"
-    authors: <strong>Shengyun Si</strong>*, Xinpeng Wang*, Guangyao Zhai, Nassir Navab, Barbara Plank
+    authors: <strong>Shengyun Si</strong>, Xinpeng Wang, Guangyao Zhai, Nassir Navab, Barbara Plank
     conference_short: Arxiv
     conference: <strong>Arxiv</strong>
     pdf: https://arxiv.org/abs/2503.17882
