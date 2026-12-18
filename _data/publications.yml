@@ -3,7 +3,7 @@ main:
     authors: <strong>Shengyun Si</strong>, Junjie Chu, Ye Leng, Yang Zhang
     conference_short: ICLR 2027
     conference: <strong>ICLR</strong>, 2027
-    pdf: https://arxiv.org/abs/2611.12429
+    pdf: https://openreview.net/forum?id=hctrVEKkGJ
 
   - title: "Strong but Brittle: Simple Attacks Subvert Reasoning-based Safety Guardrails"
     authors: Shuo Chen, Zhen Han, Haokun Chen, Bailan He, <strong>Shengyun Si</strong>, Jingpei Wu, Philip Torr, Volker Tresp, Jindong Gu
