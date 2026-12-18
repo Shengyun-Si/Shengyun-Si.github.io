@@ -14,6 +14,7 @@ I obtained my B.S. degree from Zhejiang University. During this period, I did my
 - **M/LLM-Based Multiagent System**
 
 ## News
+- **[Dec. 2026]** Our paper on evaluating automated research agents has been accepted to **ICLR 2027**! 🎉
 - **[Mar. 2026]** Joined CISPA as a PhD student, starting my research on safe and reliable generative AI systems.
 - **[May. 2025]** Moved to Berlin and joined TU Berlin & DFKI as a full-time researcher.
 - **[Feb. 2025]** Graduated from the Technical University of Munich. My master thesis, *"Balancing Act: Navigating the
